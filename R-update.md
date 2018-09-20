@@ -1,6 +1,6 @@
 Welcome to the r-best-practices wiki!
 
-In Terminal: sudo gedit /etc/apt/sources.list The file will be opened in gedit. Append to file in the end: ## For installing and updating R deb http://cran.gis-lab.info/bin/linux/ubuntu trusty/
+In Terminal: sudo gedit /etc/apt/sources.list The file will be opened in gedit. Append to file in the end: ## For installing and updating R deb http://cran.gis-lab.info/bin/linux/ubuntutrusty/
 
 Save the file and close gedit. In Terminal write: sudo apt-get update
 
